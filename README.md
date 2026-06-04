@@ -20,7 +20,7 @@ I work across the full stack of applied AI — from data ingestion and model rea
 
 ## Stack
 
-Python · TypeScript · PyTorch · FastAPI · Next.js · GCP · Modal · MuJoCo · Docker
+Python · TypeScript · PyTorch · FastAPI · Next.js · GCP · Modal · Docker
 
 ## Currently
 
